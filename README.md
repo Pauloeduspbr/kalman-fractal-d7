@@ -45,6 +45,8 @@ Uso educacional e de analise tecnica. Este material nao constitui recomendacao d
 
 C++/MQL5 port of an adaptive smoothing indicator (a Kalman filter applied over a fractional EMA) for use as a Custom Indicator in MetaTrader 5.
 
+![Kalman Fractal D7](screenshot.png)
+
 ### What it is
 
 This indicator implements a single-state Kalman filter (state, covariance P, gain K) whose input measurement is not the raw price but a fractional EMA — an exponential moving average computed with a sub-integer period (e.g. 0.5). This pre-conditioning makes the input oscillate around price in a controlled way, amplifying the innovation (the residual between the measurement and the estimated state) exactly at the market's structural turning points, instead of weighting every bar equally.
